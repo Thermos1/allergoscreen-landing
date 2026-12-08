@@ -518,7 +518,7 @@ const ru: Strings = {
       {
         slug: "temirtau",
         city: "Темиртау",
-        addresses: ["пр. Мира, 114"],
+        addresses: ["ул. Победы, 10, стоматология «Ботан»"],
         hours: "Пн–Сб 08:00–12:00",
       },
       {
@@ -999,7 +999,7 @@ const kk: Strings = {
       {
         slug: "temirtau",
         city: "Теміртау",
-        addresses: ["Бейбітшілік даң., 114"],
+        addresses: ["Победы к-сі, 10, «Ботан» стоматологиясы"],
         hours: "Дс–Сб 08:00–12:00",
       },
       {
@@ -1475,7 +1475,7 @@ const en: Strings = {
       {
         slug: "temirtau",
         city: "Temirtau",
-        addresses: ["Mira Ave., 114"],
+        addresses: ["10 Pobedy St., Botan dental clinic"],
         hours: "Mon–Sat 08:00–12:00",
       },
       {
